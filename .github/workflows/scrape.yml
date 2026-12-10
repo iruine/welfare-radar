@@ -40,10 +40,12 @@ jobs:
         run: |
           git config user.name "welfare-radar-bot"
           git config user.email "welfare-radar-bot@users.noreply.github.com"
-          git fetch origin gh-pages || git checkout --orphan gh-pages
-          git checkout gh-pages 2>/dev/null || git checkout -b gh-pages origin/gh-pages 2>/dev/null || true
+          git fetch origin gh-pages
+          mkdir -p /tmp/radar-pages
+          cp docs/index.html docs/README.md /tmp/radar-pages/
+          git checkout gh-pages 2>/dev/null || git checkout -b gh-pages origin/gh-pages
           git rm -rf --ignore-unmatch --cached . 2>/dev/null || true
-          cp -r docs/index.html docs/README.md ./
+          cp /tmp/radar-pages/index.html /tmp/radar-pages/README.md ./
           git add -A
           git diff --cached --quiet || git commit -m "pages update $(date -u +%Y%m%d-%H%M)"
           git push origin HEAD:gh-pages
