@@ -1,9 +1,279 @@
 # 📡 AI 公益中转站雷达
 
-> 每小时自动更新 · 最近更新 2026-12-11 04:10（北京时间）
+> 每小时自动更新 · 最近更新 2026-12-11 04:28（北京时间）
 
-## Claude（anthropic）
+## 免费模型池（269 条）
+- 🟢 **xiaomi-mimo-v2.6-pro-free** free_tier https://aihubmix.com
+- 🟢 **coding-glm-5.3-free** free_tier https://aihubmix.com
+- 🟢 **xiaomi-mimo-v2.6-flash-free** free_tier https://aihubmix.com
+- 🟢 **agents-a1-free** free_tier https://aihubmix.com
+- 🟢 **intern-s2-free** free_tier https://aihubmix.com
+- 🟢 **dots-3-note-preview-free** free_tier https://aihubmix.com
+- 🟢 **lfm-2.5-2.6b-free** free_tier https://aihubmix.com
+- 🟢 **nemotron-3.5-lightning-free** free_tier https://aihubmix.com
+- 🟢 **coding-glm-5.2-free** free_tier https://aihubmix.com
+- 🟢 **coding-kimi-k3-free** free_tier https://aihubmix.com
+- 🟢 **nemotron-3-nano-omni-30b-a3b-reasoning-free** free_tier https://aihubmix.com
+- 🟢 **nemotron-3-ultra-550b-a55b-free** free_tier https://aihubmix.com
+- 🟢 **nemotron-3.5-content-safety-free** free_tier https://aihubmix.com
+- 🟢 **north-mini-code-free** free_tier https://aihubmix.com
+- 🟢 **coding-minimax-m3-free** free_tier https://aihubmix.com
+- 🟢 **coding-glm-5.1-free** free_tier https://aihubmix.com
+- 🟢 **coding-minimax-m2.7-free** free_tier https://aihubmix.com
+- 🟢 **coding-glm-5-free** free_tier https://aihubmix.com
+- 🟢 **coding-glm-5-turbo-free** free_tier https://aihubmix.com
+- 🟢 **coding-minimax-m2.5-free** free_tier https://aihubmix.com
+- 🟢 **glm-4.7-flash-free** free_tier https://aihubmix.com
+- 🟢 **coding-glm-4.7-free** free_tier https://aihubmix.com
+- 🟢 **k2.6-code-preview-free** free_tier https://aihubmix.com
+- 🟢 **qwen3.6-plus-preview-free** free_tier https://aihubmix.com
+- 🟢 **coding-minimax-m2.1-free** free_tier https://aihubmix.com
+- 🟢 **kimi-for-coding-free** free_tier https://aihubmix.com
+- 🟢 **coding-glm-4.6-free** free_tier https://aihubmix.com
+- 🟢 **coding-minimax-m2-free** free_tier https://aihubmix.com
+- 🟢 **mimo-v2-flash-free** free_tier https://aihubmix.com
+- 🟢 **coding-glm-5.3-flash-free** free_tier https://aihubmix.com
+- 🟢 **gemma-4-31b-it-free** free_tier https://aihubmix.com
+- 🟢 **gemma-4-26b-a4b-it-free** free_tier https://aihubmix.com
+- 🟢 **nemotron-3.5-super-vl-free** free_tier https://aihubmix.com
+- 🟢 **xing4.0-29b-a4b-free** free_tier https://aihubmix.com
+- 🟢 **flint-v1.0-free** free_tier https://aihubmix.com
+- 🟢 **crouton-alpha-free** free_tier https://aihubmix.com
+- 🟢 **laguna-xs-2.1-free** free_tier https://aihubmix.com
+- 🟢 **laguna-s-2.1-free** free_tier https://aihubmix.com
+- 🟢 **qwen3.8-flash-free** free_tier https://aihubmix.com
+- 🟢 **qwen3.8-max-free** free_tier https://aihubmix.com
+- 🟢 **nemotron-3-super-120b-a12b-free** free_tier https://aihubmix.com
+- 🟢 **union-alpha-free** free_tier https://aihubmix.com
+- 🟢 **hy3-free** free_tier https://aihubmix.com
+- 🟢 **minimax-m2.7-free** free_tier https://aihubmix.com
+- 🟢 **ling-3.0-tiny-free** free_tier https://aihubmix.com
+- 🟢 **ling-3.0-flash-free** free_tier https://aihubmix.com
+- 🟢 **nemotron-nano-9b-v2-free** free_tier https://aihubmix.com
+- 🟢 **nemotron-nano-12b-v2-vl-free** free_tier https://aihubmix.com
+- 🟢 **nemotron-3-nano-30b-a3b-free** free_tier https://aihubmix.com
+- 🟢 **xiaomi-mimo-v2-omni-free** free_tier https://aihubmix.com
+- 🟢 **xiaomi-mimo-v2-pro-free** free_tier https://aihubmix.com
+- 🟢 **xiaomi-mimo-v2.5-free** free_tier https://aihubmix.com
+- 🟢 **xiaomi-mimo-v2.5-pro-free** free_tier https://aihubmix.com
+- 🟢 **DeepSeek-V4-Flash, Qwen3.8-Flash-Next** free_tier https://developer.amd.com.cn/radeon/tokenfactory
+- 🟢 **AnyRouter Free** rotating_free_model https://anyrouter.dev
+- 🟢 **Dots3-Note Preview** free_tier https://anyrouter.dev
+- 🟢 **LFM 2.5 2.6B** free_tier https://anyrouter.dev
+- 🟢 **Nemotron 3 Embed 1B** free_tier https://anyrouter.dev
+- 🟢 **Nemotron Parse 2.0** free_tier https://anyrouter.dev
+- 🟢 **Riva Translate 4B Instruct v2** free_tier https://anyrouter.dev
+- 🟢 **Liquid d1** free_tier https://anyrouter.dev
+- 🟢 **Mercury Decide** free_tier https://anyrouter.dev
+- 🟢 **Strands Decider 2B** free_tier https://anyrouter.dev
+- 🟢 **Apodex 1.1 Mini** free_tier https://anyrouter.dev
+- 🟢 **SubQ Preview** free_tier https://anyrouter.dev
+- 🟢 **SubQ Snap Preview** free_tier https://anyrouter.dev
+- 🟢 **THX-01** free_tier https://anyrouter.dev
+- 🟢 **Glyph Cluster** free_tier https://anyrouter.dev
+- 🟢 **Span-01 Lite** free_tier https://anyrouter.dev
+- 🟢 **Amos 1 Large** free_tier https://anyrouter.dev
+- 🟢 **Amos 1 Mini** free_tier https://anyrouter.dev
+- 🟢 **Amos 1 Small** free_tier https://anyrouter.dev
+- 🟢 **Nemotron 3.5 Super VL 120B A12B** free_tier https://anyrouter.dev
+- 🟢 **Xing4.0 29B A4B** free_tier https://anyrouter.dev
+- 🟢 **Beam 1.0** free_tier https://anyrouter.dev
+- 🟢 **OpenRouter: Body Builder (beta)** free_tier https://anyrouter.dev
+- 🟢 **OpenRouter: Pareto Code Router** free_tier https://anyrouter.dev
+- 🟢 **GLM-4.5-Flash** free_tier https://anyrouter.dev
+- 🟢 **AnyRouter Hermes** free_tier https://anyrouter.dev
+- 🟢 **AnyRouter Cowork** free_tier https://anyrouter.dev
+- 🟢 **AnyRouter Auto** free_tier https://anyrouter.dev
+- 🟢 **AnyRouter Decision** free_tier https://anyrouter.dev
+- 🟢 **AnyRouter Latest** free_tier https://anyrouter.dev
+- 🟢 **DeepSeek-V4-Flash** free_tier https://anyrouter.dev
+- 🟢 **Gemma 4 31B** free_tier https://anyrouter.dev
+- 🟢 **Muse Glimmer 30B** free_tier https://anyrouter.dev
+- 🟢 **MiniMax M3.1 Flash** free_tier https://anyrouter.dev
+- 🟢 **Nemotron 3 Ultra 550B** free_tier https://anyrouter.dev
+- 🟢 **Nemotron 3.5 Lightning 30B A3B** free_tier https://anyrouter.dev
+- 🟢 **GPT-OSS 20B** free_tier https://anyrouter.dev
+- 🟢 **Inkling Small** free_tier https://anyrouter.dev
+- 🟢 **Inkling** free_tier https://anyrouter.dev
+- 🟢 **gemma (latest)** free_tier https://anyrouter.dev
+- 🟢 **North Mini Code** free_tier https://anyrouter.dev
+- 🟢 **Nemotron-3 Nano Omni 30B-A3B (Reasoning)** free_tier https://anyrouter.dev
+- 🟢 **Flint** free_tier https://anyrouter.dev
+- 🟢 **Nemotron 3.5 Embed 1B** free_tier https://anyrouter.dev
+- 🟢 **Nemotron 3.5 Embed 8B** free_tier https://anyrouter.dev
+- 🟢 **Apple Foundation Model** free_tier https://anyrouter.dev
+- 🟢 **PPLX Decider Flash v1.2 (on-device)** free_tier https://anyrouter.dev
+- 🟢 **Nemotron 3.5 Bolt E4B** free_tier https://anyrouter.dev
+- 🟢 **d3-edge** free_tier https://anyrouter.dev
+- 🟢 **d3-flash** free_tier https://anyrouter.dev
+- 🟢 **d3-lite** free_tier https://anyrouter.dev
+- 🟢 **d3-mini** free_tier https://anyrouter.dev
+- 🟢 **d3-nano** free_tier https://anyrouter.dev
+- 🟢 **d3-ultra** free_tier https://anyrouter.dev
+- 🟢 **LFM 2.5 Embedding 350M** free_tier https://anyrouter.dev
+- 🟢 **Crouton Alpha** free_tier https://anyrouter.dev
+- 🟢 **Agents A1** free_tier https://anyrouter.dev
+- 🟢 **Atria Dawn Preview** free_tier https://anyrouter.dev
+- 🟢 **Atria Dawn** free_tier https://anyrouter.dev
+- 🟢 **Laya** free_tier https://anyrouter.dev
+- 🟢 **Gemma 3n E2B (on-device)** free_tier https://anyrouter.dev
+- 🟢 **Intern S2** free_tier https://anyrouter.dev
+- 🟢 **Codex Mini (Latest)** free_tier https://anyrouter.dev
+- 🟢 **GPT-5.3 Codex Spark** free_tier https://anyrouter.dev
+- 🟢 **Free Models Router** free_tier https://anyrouter.dev
+- 🟢 **OpenRouter: Fusion** free_tier https://anyrouter.dev
+- 🟢 **Fugu** free_tier https://anyrouter.dev
+- 🟢 **Hermes 3 Llama 3.1 405B** free_tier https://anyrouter.dev
+- 🟢 **Grok 4.1 Fast Reasoning** free_tier https://anyrouter.dev
+- 🟢 **LongCat-2.5** free_tier https://anyrouter.dev
+- 🟢 **Nemotron 3.5 Content Safety** free_tier https://anyrouter.dev
+- 🟢 **glm-flash (latest)** free_tier https://anyrouter.dev
+- 🟢 **Ornith 1.5 122B** free_tier https://anyrouter.dev
+- 🟢 **Laguna XS 2.1** free_tier https://anyrouter.dev
+- 🟢 **Laguna S 2.1** free_tier https://anyrouter.dev
+- 🟢 **LongCat-2.5-Preview** free_tier https://anyrouter.dev
+- 🟢 **Kimi K3** free_tier https://anyrouter.dev
+- 🟢 **kimi (latest)** free_tier https://anyrouter.dev
+- 🟢 **Kev 4B** free_tier https://anyrouter.dev
+- 🟢 **Microsoft-Decision-1** free_tier https://anyrouter.dev
+- 🟢 **Nemotron-3 Super 120B** free_tier https://anyrouter.dev
+- 🟢 **PPLX Decider v1.1 (27B)** free_tier https://anyrouter.dev
+- 🟢 **Span-01** free_tier https://anyrouter.dev
+- 🟢 **Jev** free_tier https://anyrouter.dev
+- 🟢 **Solar Decide Flash** free_tier https://anyrouter.dev
+- 🟢 **Solar Decide** free_tier https://anyrouter.dev
+- 🟢 **Amos 1 Medium** free_tier https://anyrouter.dev
+- 🟢 **Ling-3.1-flash** free_tier https://anyrouter.dev
+- 🟢 **Space Bunny Alpha** free_tier https://anyrouter.dev
+- 🟢 **Ling-3.0-flash-Sante** free_tier https://anyrouter.dev
+- 🟢 **Fledge Alpha** free_tier https://anyrouter.dev
+- 🟢 **Ling-3.0-flash-VL** free_tier https://anyrouter.dev
+- 🟢 **Ling-3.0-tiny** free_tier https://anyrouter.dev
+- 🟢 **Nex-N2.5-Mini** free_tier https://anyrouter.dev
+- 🟢 **Nex-N2.5-Pro** free_tier https://anyrouter.dev
+- 🟢 **Llama 3.3 70B, GPT-OSS 120B, Qwen3 30B, GLM 4.7 Flash** free_tier https://workers.ai
+- 🟢 **$1 signup credit** free_credits https://fireworks.ai
+- 🟢 **48 models across 8 upstream providers** sponsored_inference https://freetheai.xyz
+- 🟢 **gemini-3.8-flash and nine other models** free_tier https://aistudio.google.com
+- 🟢 **gpt-oss-120b, gpt-oss-20b, qwen3.8-27b** free_tier https://console.groq.com
+- 🟢 **$0.10 monthly inference credit** free_credits https://huggingface.co/inference
+- 🟢 **Auto Free** rotating_free_model 免Key https://kilo.ai
+- 🟢 **NVIDIA: Nemotron 3 Ultra (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Dots Studio: Dots3-Note Preview (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **NVIDIA: Nemotron 3.5 Lightning (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Cohere: North Mini Code (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **NVIDIA: Nemotron 3 Nano Omni (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **OpenRouter Free Models Router** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Stealth: Glyph Cluster (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **NVIDIA: Nemotron 3.5 Super VL (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Reflection: Beam 1.0 (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Crouton Alpha** rotating_free_model 免Key https://kilo.ai
+- 🟢 **LiquidAI: LFM3-1.7B (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **LiquidAI: LFM2.5-2.6B (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Thinking Machines: Inkling Small (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **NVIDIA: Nemotron 3.5 Content Safety (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **XingChen: Xing4.0 29B A4B (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Recursive: Flint (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Thinking Machines: Inkling (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Google: Gemma 4 31B (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **inclusionAI: Ling 3.1 Flash 1019 (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Poolside: Laguna S 2.1 (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Poolside: Laguna XS 2.1 (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **NVIDIA: Nemotron 3 Super (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **MiniMax: MiniMax M3.1 Flash (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Stealth: Cat Jam (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **StepFun: Step 5 Preview (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **inclusionAI: Ling 3.1 Flash** rotating_free_model 免Key https://kilo.ai
+- 🟢 **inclusionAI: Ling 3.0 Flash Sante (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **StepFun: Step 3.7 Flash (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Apodex: Apodex 1.1 Mini (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Space Bunny Alpha (retires Oct 5)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **Qwen: Qwen3.8 27B (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **inclusionAI: Ling 3.0 Flash Fin (free)** rotating_free_model 免Key https://kilo.ai
+- 🟢 **:free model ids and kilo-auto/free** keyless 免Key https://kilo.ai
+- 🟢 **codestral-latest** free_tier 免Key https://llm7.io
+- 🟢 **mistral-Nemo-Instruct-2407** free_tier 免Key https://llm7.io
+- 🟢 **gpt-oss:20b** free_tier 免Key https://llm7.io
+- 🟢 **nemotron-3-nano:30b** free_tier 免Key https://llm7.io
+- 🟢 **DeepSeek-V4-Flash-0731** free_tier 免Key https://llm7.io
+- 🟢 **minimax-m2.7** free_tier 免Key https://llm7.io
+- 🟢 **GLM-5.3-Flash** free_tier 免Key https://llm7.io
+- 🟢 **gemma4:31b** free_tier 免Key https://llm7.io
+- 🟢 **glm-5.2** free_tier 免Key https://llm7.io
+- 🟢 **minimax-m3** free_tier 免Key https://llm7.io
+- 🟢 **deepseek-v4-pro** free_tier 免Key https://llm7.io
+- 🟢 **GLM-5.3-Flash, DeepSeek-V4-Flash-0731, minimax-m2.7** free_tier 免Key https://llm7.io
+- 🟢 **Mistral Large 3, Medium 3.5, Small 4, Devstral 2** free_tier https://console.mistral.ai
+- 🟢 **Qwen3, DeepSeek-R1, GLM** free_tier https://www.modelscope.cn
+- 🟢 **¥15 sign-up voucher** free_credits https://platform.kimi.com
+- 🟢 **Ling 3.0 Flash Fin, Ling 3.0 Flash Sante** free_tier https://novita.ai
+- 🟢 **Nemotron 3, GLM 5.3, Kimi K3, GPT-OSS 20B and more** free_tier https://build.nvidia.com
+- 🟢 **mimo-v2.6-flash-free** free_tier https://opencode.ai/zen
+- 🟢 **nemotron-3.5-lightning-free** free_tier https://opencode.ai/zen
+- 🟢 **deepseek-v4.1-flash-free** free_tier https://opencode.ai/zen
+- 🟢 **nemotron-3.5-super-vl-free** free_tier https://opencode.ai/zen
+- 🟢 **glm-5.3-flash-free** free_tier https://opencode.ai/zen
+- 🟢 **beam-free** free_tier https://opencode.ai/zen
+- 🟢 **flint-40b-free** free_tier https://opencode.ai/zen
+- 🟢 **crouton-alpha-free** free_tier https://opencode.ai/zen
+- 🟢 **iceman-free** free_tier https://opencode.ai/zen
+- 🟢 **inkling-2-small-free** free_tier https://opencode.ai/zen
+- 🟢 **pulse-alpha-free** free_tier https://opencode.ai/zen
+- 🟢 **jev-1.13-free** free_tier https://opencode.ai/zen
+- 🟢 **minimax-m3.1-flash-free** free_tier https://opencode.ai/zen
+- 🟢 **longcat-2.5-preview-free** free_tier https://opencode.ai/zen
+- 🟢 **space-bunny-free** free_tier https://opencode.ai/zen
+- 🟢 **muse-spark-1.3-contributor-free** free_tier https://opencode.ai/zen
+- 🟢 **muse-spark-1.2-contributor-free** free_tier https://opencode.ai/zen
+- 🟢 **ll-alpha-free** free_tier https://opencode.ai/zen
+- 🟢 **cat-jam-free** free_tier https://opencode.ai/zen
+- 🟢 **step-5-preview-free** free_tier https://opencode.ai/zen
+- 🟢 **ling-3.1-flash-free** free_tier https://opencode.ai/zen
+- 🟢 **ling-3.0-flash-fin-free** free_tier https://opencode.ai/zen
+- 🟢 **nemotron-3-ultra-free** free_tier https://opencode.ai/zen
+- 🟢 **exo-free** free_tier https://opencode.ai/zen
+- 🟢 **fledge-alpha-free** free_tier https://opencode.ai/zen
+- 🟢 **deepseek-v4-flash-free** free_tier https://opencode.ai/zen
+- 🟢 **mimo-v2.5-free** free_tier https://opencode.ai/zen
+- 🟢 **Dots Studio: Dots3-Note Preview (free)** free_tier https://openrouter.ai
+- 🟢 **LiquidAI: LFM2.5-2.6B (free)** free_tier https://openrouter.ai
+- 🟢 **NVIDIA: Nemotron 3.5 Lightning (free)** free_tier https://openrouter.ai
+- 🟢 **Cohere: North Mini Code (free)** free_tier https://openrouter.ai
+- 🟢 **NVIDIA: Nemotron 3 Ultra (free)** free_tier https://openrouter.ai
+- 🟢 **NVIDIA: Nemotron 3 Nano Omni (free)** free_tier https://openrouter.ai
+- 🟢 **Google: Gemma 4 26B A4B  (free)** free_tier https://openrouter.ai
+- 🟢 **Google: Gemma 4 31B (free)** free_tier https://openrouter.ai
+- 🟢 **Google: Lyria 3 Pro Preview** free_tier https://openrouter.ai
+- 🟢 **Google: Lyria 3 Clip Preview** free_tier https://openrouter.ai
+- 🟢 **Free Models Router** rotating_free_model https://openrouter.ai
+- 🟢 **NVIDIA: Nemotron 3.5 Super VL (free)** free_tier https://openrouter.ai
+- 🟢 **XingChen: Xing4.0 29B A4B (free)** free_tier https://openrouter.ai
+- 🟢 **Recursive: Flint (free)** free_tier https://openrouter.ai
+- 🟢 **Crouton Alpha** free_tier https://openrouter.ai
+- 🟢 **LiquidAI: LFM3-1.7B (free)** free_tier https://openrouter.ai
+- 🟢 **NVIDIA: Nemotron 3.5 Content Safety (free)** free_tier https://openrouter.ai
+- 🟢 **Thinking Machines: Inkling Small (free)** free_tier https://openrouter.ai
+- 🟢 **Thinking Machines: Inkling (free)** free_tier https://openrouter.ai
+- 🟢 **Poolside: Laguna S 2.1 (free)** free_tier https://openrouter.ai
+- 🟢 **Poolside: Laguna XS 2.1 (free)** free_tier https://openrouter.ai
+- 🟢 **NVIDIA: Nemotron 3 Super (free)** free_tier https://openrouter.ai
+- 🟢 **MiniMax: MiniMax M3.1 Flash (free)** free_tier https://openrouter.ai
+- 🟢 **Apodex: Apodex 1.1 Mini (free)** free_tier https://openrouter.ai
+- 🟢 **inclusionAI: Ling 3.1 Flash** free_tier https://openrouter.ai
+- 🟢 **inclusionAI: Ling 3.0 Flash Sante (free)** free_tier https://openrouter.ai
+- 🟢 **Space Bunny Alpha** free_tier https://openrouter.ai
+- 🟢 **Qwen: Qwen3.8 27B (free)** free_tier https://openrouter.ai
+- 🟢 **inclusionAI: Ling 3.0 Flash Fin (free)** free_tier https://openrouter.ai
+- 🟢 **:free model ids** free_tier https://openrouter.ai
+- 🟢 **GPT-OSS 20B Reasoning LLM (OVH)** keyless 免Key https://pollinations.ai
+- 🟢 **Meta-Llama-3.3-70B, DeepSeek-V3.1, gpt-oss-120b** free_tier https://cloud.sambanova.ai
+- 🟢 **bge-m3 embeddings, SenseVoiceSmall speech** free_tier https://www.siliconflow.cn
+- 🟢 **Real Claude, GPT and Gemini behind the sponsored/ prefix** sponsored_inference https://sponsoredtokens.com
+- 🟢 **free-glm-5.3-flash** free_tier https://tokenator.top
+- 🟢 **glm-4.7-flash, glm-4.5-flash, glm-4.6v-flash** free_tier https://z.ai
 
+## 公益中转站
+### Claude
 - 🟢 **AgentRouter** https://agentrouter.org/register?aff=NARV
   - 赠送 $175 · 签到 注册赠送 $100 + 邀请奖励 $50 + 每日签到 $25 · anthropic / openai
 - 🟢 **api456 公益站** https://api456.me/register
@@ -79,13 +349,7 @@
 - 🟢 **黑与白公益站** https://ai.hybgzs.com/
   - openai / anthropic
 
-## Gemini
-
-- 🟢 **Google AI Studio** https://itsfree.ai/provider/google-ai-studio/
-  - 赠送 $5/月 · `https://generativelanguage.googleapis.com/v1beta/openai`
-
-## GPT/OpenAI 兼容
-
+### GPT/OpenAI
 - 🟢 **88888 AI** https://88888.qzz.io/
   - 赠送 $100 · openai
 - 🟢 **cheap** https://api.cheapcodex.online/register
@@ -122,3 +386,9 @@
   - 赠送 白嫖 BaiPiao 官方福利站 · 每日签到随机 $1–$100，账号密码即注 · 签到 白嫖 BaiPiao 官方福利站 · 每日签到随机 $1–$100，账号密码即注
 - 🟢 **肖恩Ai** https://free.supxh.xin/register?code=FKGTEA
   - 赠送 ~7000 积分 · 签到 注册赠送 5000 积分 + 每日签到 2000 积分
+
+### Gemini
+- 🟢 **Google AI Studio** https://itsfree.ai/provider/google-ai-studio/
+  - 赠送 $5/月 · `https://generativelanguage.googleapis.com/v1beta/openai`
+
+### Kimi
