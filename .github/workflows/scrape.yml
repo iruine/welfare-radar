@@ -9,8 +9,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -19,9 +17,6 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: https://iruine.github.io/welfare-radar/
     steps:
       - uses: actions/checkout@v4
 
@@ -33,7 +28,7 @@ jobs:
       - name: Run scraper
         run: python scrape.py
 
-      - name: Auto commit
+      - name: Auto commit to main
         run: |
           git config user.name "welfare-radar-bot"
           git config user.email "welfare-radar-bot@users.noreply.github.com"
@@ -41,14 +36,14 @@ jobs:
           git diff --cached --quiet || git commit -m "auto update $(date -u +%Y%m%d-%H%M)"
           git push
 
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: docs
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Deploy to gh-pages (legacy Pages)
+        run: |
+          git config user.name "welfare-radar-bot"
+          git config user.email "welfare-radar-bot@users.noreply.github.com"
+          git fetch origin gh-pages || git checkout --orphan gh-pages
+          git checkout gh-pages 2>/dev/null || git checkout -b gh-pages origin/gh-pages 2>/dev/null || true
+          git rm -rf --ignore-unmatch --cached . 2>/dev/null || true
+          cp -r docs/index.html docs/README.md ./
+          git add -A
+          git diff --cached --quiet || git commit -m "pages update $(date -u +%Y%m%d-%H%M)"
+          git push origin HEAD:gh-pages
