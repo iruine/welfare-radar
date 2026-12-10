@@ -19,6 +19,9 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: https://iruine.github.io/welfare-radar/
     steps:
       - uses: actions/checkout@v4
 
