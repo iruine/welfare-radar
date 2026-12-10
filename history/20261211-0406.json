@@ -1,0 +1,868 @@
+{
+ "updated": "2026-12-11 04:06",
+ "sites": [
+  {
+   "name": "88888 AI",
+   "url": "https://88888.qzz.io/",
+   "status": "online",
+   "grant": "$100",
+   "checkin": "",
+   "protocols": "openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "AgentRouter",
+   "url": "https://agentrouter.org/register?aff=NARV",
+   "status": "online",
+   "grant": "$175",
+   "checkin": "注册赠送 $100 + 邀请奖励 $50 + 每日签到 $25",
+   "protocols": "anthropic / openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "api456 公益站",
+   "url": "https://api456.me/register",
+   "status": "online",
+   "grant": "20 积分",
+   "checkin": "「硬币」计量的公益中转 · 注册送 20 硬币，签到日续",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "bmapi 公益站",
+   "url": "https://bmapi.020212.xyz/",
+   "status": "online",
+   "grant": "100 积分",
+   "checkin": "每日签到 100 积分",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "ChatAnywhere",
+   "url": "https://chatanywhere.tech/",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "cheap",
+   "url": "https://api.cheapcodex.online/register",
+   "status": "online",
+   "grant": "$20",
+   "checkin": "注册送 $20 + 签到再领 $20 的轻量公益线路",
+   "protocols": "openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "DeadlySignal API",
+   "url": "https://myapi.creitingameplays.com/register",
+   "status": "online",
+   "grant": "",
+   "checkin": "每日签到补额度的公益 API 站 · New API 系面板",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "DGB 公益站",
+   "url": "https://freeapi.dgbmc.top/register",
+   "status": "online",
+   "grant": "注册随机送 $1–$50 · 支持临时邮箱，签到续额度",
+   "checkin": "注册随机送 $1–$50 · 支持临时邮箱，签到续额度",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "DoCode",
+   "url": "https://docode.cc/register?aff=7bWb",
+   "status": "online",
+   "grant": "~$360",
+   "checkin": "",
+   "protocols": "anthropic / openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Future Hub",
+   "url": "https://api.futureppo.top/register",
+   "status": "online",
+   "grant": "~$20",
+   "checkin": "每日签到 $20",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "GGBOOM 公益站",
+   "url": "https://ai.qaq.al/",
+   "status": "online",
+   "grant": "",
+   "checkin": "Codex 系免费网关 · sign.qaq.al 过 PoW 签到领分发余额",
+   "protocols": "",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Google AI Studio",
+   "url": "https://itsfree.ai/provider/google-ai-studio/",
+   "status": "online",
+   "grant": "$5/月",
+   "checkin": "",
+   "protocols": "`https://generativelanguage.googleapis.com/v1beta/openai`",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub",
+    "ai-welfare-hub",
+    "ai-welfare-hub",
+    "ai-welfare-hub",
+    "ai-welfare-hub",
+    "ai-welfare-hub",
+    "ai-welfare-hub",
+    "ai-welfare-hub",
+    "ai-welfare-hub",
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Grox",
+   "url": "https://www.mcgrox.top/register",
+   "status": "online",
+   "grant": "~$100",
+   "checkin": "",
+   "protocols": "openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "HLOOL API",
+   "url": "https://api.hlool.top/register",
+   "status": "online",
+   "grant": "LDC 3 积分 = $1 充值兑换 · Codex 0.5x / Claude CC 2x 分组公益站",
+   "checkin": "",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Huainova",
+   "url": "https://ai.huaibao.top/register",
+   "status": "online",
+   "grant": "",
+   "checkin": "注册送起步额度 · 签到 + 游戏玩法 + 深夜定点抽奖的公益站",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Impact Relay",
+   "url": "https://impact-relay.com/sign-up",
+   "status": "online",
+   "grant": "",
+   "checkin": "多模型 API 网关 · 注册不送额度、无签到，目录内有 7 个定价为 0 的 -free 语言模型",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Key智API",
+   "url": "https://aitokey.top",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Kilo AI Gateway",
+   "url": "https://kilo.ai/docs/gateway/models-and-providers",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "KiosAPI",
+   "url": "https://kiosapi.com/sign-up",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Liminality",
+   "url": "https://beizhi.dedyn.io/register",
+   "status": "online",
+   "grant": "~100 积分",
+   "checkin": "每日签到 100 积分",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "LinkAGI",
+   "url": "https://api.linktoagi.com/sign-up?utm_source=ai-welfare-hub&utm_medium=directory&utm_campaign=trial_20261029",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "LiveLove AI",
+   "url": "https://livelove.dev/register",
+   "status": "online",
+   "grant": "$1",
+   "checkin": "",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Long的AI",
+   "url": "https://aaawinn.xyz/sign-up?aff=cspn",
+   "status": "online",
+   "grant": "$5",
+   "checkin": "",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Lunora API",
+   "url": "https://www.uselunora.com/register",
+   "status": "online",
+   "grant": "订阅制中转 · 进 QQ 群领约 $10 GPT Pro 订阅，每日签到领小额",
+   "checkin": "订阅制中转 · 进 QQ 群领约 $10 GPT Pro 订阅，每日签到领小额",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Matrix",
+   "url": "https://matrix.mzsjai.com/login",
+   "status": "online",
+   "grant": "600 积分",
+   "checkin": "",
+   "protocols": "",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Moyuu AI 公益站",
+   "url": "https://moyuu.cc/register",
+   "status": "online",
+   "grant": "Moyuu 公益站 · 赠送以控制台实际为准，面板每日更新",
+   "checkin": "",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "NOFX",
+   "url": "https://nofx.one/zh-CN/sign-in?ref=1B51CYR5",
+   "status": "online",
+   "grant": "30 积分",
+   "checkin": "注册赠送 20 积分 + 邀请奖励 5 积分 + 每日签到 5 积分",
+   "protocols": "",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "NovAI",
+   "url": "https://aiapi-pro.com/register",
+   "status": "online",
+   "grant": "$2",
+   "checkin": "注册赠送 $2 + 邀请奖励 $0 + 每日签到 $0",
+   "protocols": "openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "OpenCSG",
+   "url": "https://opencsg.com",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Redapi",
+   "url": "https://redapi.vip/register",
+   "status": "online",
+   "grant": "$5",
+   "checkin": "",
+   "protocols": "anthropic / openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "S3AI API",
+   "url": "https://ai.furry.vg/register",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "SeekAI",
+   "url": "https://seekai.cc/sign-up?aff=jVlv",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "ShareLLM",
+   "url": "https://sharellm.net/register",
+   "status": "online",
+   "grant": "~$120",
+   "checkin": "",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Tokeness",
+   "url": "https://tokeness.ai/sign-up",
+   "status": "online",
+   "grant": "~$0.50",
+   "checkin": "每日签到 $0.50",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "TrueSOTA",
+   "url": "https://true-sota.com/register?aff=8DTJUTUBJNE3",
+   "status": "online",
+   "grant": "$20",
+   "checkin": "注册赠送 $0 + 邀请奖励 $20 + 每日签到 $0",
+   "protocols": "openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Ultra Router",
+   "url": "https://ultrarouter.org/register",
+   "status": "online",
+   "grant": "~$28",
+   "checkin": "每日签到 $28",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "V-API 公益站",
+   "url": "https://v-api.de5.net/register",
+   "status": "online",
+   "grant": "每日随机签到额度 + LDC 积分兑换的公益站",
+   "checkin": "每日随机签到额度 + LDC 积分兑换的公益站",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "Vyce AI",
+   "url": "https://vyceai.com/signup?ref=VYCE_HZ3N7M",
+   "status": "online",
+   "grant": "~$10",
+   "checkin": "",
+   "protocols": "openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "YisamaAPI",
+   "url": "https://api.yisama.asia/register",
+   "status": "online",
+   "grant": "$1",
+   "checkin": "注册送 $1 站内额度，支持每日签到的按量计费中转",
+   "protocols": "openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "免费 ChatGPT API",
+   "url": "https://free.v36.cm/register",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "初叶 Furry API",
+   "url": "https://ai.chuyel.top/sign-up",
+   "status": "online",
+   "grant": "~10 积分",
+   "checkin": "每日签到 10 积分",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "北洛API",
+   "url": "https://beiluoxi.xyz/",
+   "status": "online",
+   "grant": "",
+   "checkin": "提供多模型 API 接入，注册用户可每日签到领取站内额度",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "君の公益",
+   "url": "https://muyuan.do/",
+   "status": "online",
+   "grant": "",
+   "checkin": "LinuxDo 个人公益网关 · 只认 Codex CLI / Claude Code CLI，签到看资源",
+   "protocols": "openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "启源星",
+   "url": "https://chuan.sylu.cc/register",
+   "status": "online",
+   "grant": "$100",
+   "checkin": "邀请奖励 $50 + 每日签到 $50",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "小欢公益站",
+   "url": "https://free-llm.cups.moe",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "幻城网安",
+   "url": "https://api.hcnsec.cn/sign-up?aff=zDqY",
+   "status": "online",
+   "grant": "",
+   "checkin": "新疆幻城网安科技公益大模型安全网关 · 注册开放，每日签到，余额可兑 SVIP",
+   "protocols": "anthropic / openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "星河AI-key",
+   "url": "https://key.x-dun.com/register",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "星见雅 API",
+   "url": "https://new.xinjianya.top/sign-up",
+   "status": "online",
+   "grant": "~$20",
+   "checkin": "银狮计价公益站 · 注册送 200 银狮（约 $20），签到随机爆送",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "橘子API",
+   "url": "https://api.juziai.cc/register",
+   "status": "online",
+   "grant": "$50",
+   "checkin": "注册送 $50 + 每日签到的公益聚合站",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "熊猫API",
+   "url": "https://api520.pro/register",
+   "status": "online",
+   "grant": "~$200",
+   "checkin": "",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "白嫖福利站",
+   "url": "https://ai.baipiao.co/",
+   "status": "online",
+   "grant": "白嫖 BaiPiao 官方福利站 · 每日签到随机 $1–$100，账号密码即注",
+   "checkin": "白嫖 BaiPiao 官方福利站 · 每日签到随机 $1–$100，账号密码即注",
+   "protocols": "",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "维云",
+   "url": "https://vsllm.com/register?aff=Aci9",
+   "status": "online",
+   "grant": "",
+   "checkin": "维云模型开放平台 · GitHub/OIDC 登录，67+ 模型，签到暂未开放",
+   "protocols": "anthropic / openai",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "聚合 API（aiyiwei）",
+   "url": "https://aiyiwei.vip/register",
+   "status": "online",
+   "grant": "签到日送约 $0.3 · 综合倍率 0.2–0.8 的聚合中转",
+   "checkin": "签到日送约 $0.3 · 综合倍率 0.2–0.8 的聚合中转",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "肖恩Ai",
+   "url": "https://free.supxh.xin/register?code=FKGTEA",
+   "status": "online",
+   "grant": "~7000 积分",
+   "checkin": "注册赠送 5000 积分 + 每日签到 2000 积分",
+   "protocols": "",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "薄荷公益站",
+   "url": "https://x666.me/",
+   "status": "online",
+   "grant": "$50",
+   "checkin": "LinuxDo 授权注册送 25 点 · 转盘签到续额度，附 Gemini Antigravity 渠道",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "词元枢阁 Token Nexus",
+   "url": "https://api.aisz.mom/register",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "露娜",
+   "url": "https://freeapi.site/register",
+   "status": "online",
+   "grant": "",
+   "checkin": "签到日随机 1–999 额度的聚合网关 · 邮箱白名单制",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  },
+  {
+   "name": "黑与白公益站",
+   "url": "https://ai.hybgzs.com/",
+   "status": "online",
+   "grant": "",
+   "checkin": "",
+   "protocols": "openai / anthropic",
+   "source": "ai-welfare-hub",
+   "sources": [
+    "ai-welfare-hub",
+    "ai-welfare-hub"
+   ]
+  }
+ ],
+ "models": [
+  {
+   "name": "Google: Gemma 4 31B (free)",
+   "provider": "Google",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "Google: Gemma 4 26B A4B  (free)",
+   "provider": "Google",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+   "provider": "Nvidia",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "Recursive: Flint 1.1 (free)",
+   "provider": "Recursive",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+   "provider": "Nvidia",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "NVIDIA: Nemotron 3 Ultra (free)",
+   "provider": "Nvidia",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "ScaleDown: Toolcall (free)",
+   "provider": "Scaledown",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "Meta: Muse Ember 1.1 (free)",
+   "provider": "Meta",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "Recursive: Flint Latest (free)",
+   "provider": "~recursive",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+   "provider": "Nvidia",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "LiquidAI: LFM3-1.7B (free)",
+   "provider": "Liquid",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "Google: Lyria 3 Pro Preview",
+   "provider": "Google",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "Google: Lyria 3 Clip Preview",
+   "provider": "Google",
+   "limit": "20 RPM · 50 RPD",
+   "url": "",
+   "source": "free-ai-models"
+  },
+  {
+   "name": "GPT-6 Luna, no reasoning (Azure)",
+   "provider": "Pollinations AI",
+   "limit": "anonymous tier (no key)",
+   "url": "",
+   "source": "free-ai-models"
+  }
+ ]
+}
