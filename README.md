@@ -1,0 +1,124 @@
+# 📡 AI 公益中转站雷达
+
+> 每小时自动更新 · 最近更新 2026-12-11 04:08（北京时间）
+
+## Claude（anthropic）
+
+- 🟢 **AgentRouter** https://agentrouter.org/register?aff=NARV
+  - 赠送 $175 · 签到 注册赠送 $100 + 邀请奖励 $50 + 每日签到 $25 · anthropic / openai
+- 🟢 **api456 公益站** https://api456.me/register
+  - 赠送 20 积分 · 签到 「硬币」计量的公益中转 · 注册送 20 硬币，签到日续 · openai / anthropic
+- 🟢 **bmapi 公益站** https://bmapi.020212.xyz/
+  - 赠送 100 积分 · 签到 每日签到 100 积分 · openai / anthropic
+- 🟢 **ChatAnywhere** https://chatanywhere.tech/
+  - openai / anthropic
+- 🟢 **DeadlySignal API** https://myapi.creitingameplays.com/register
+  - 签到 每日签到补额度的公益 API 站 · New API 系面板 · openai / anthropic
+- 🟢 **DGB 公益站** https://freeapi.dgbmc.top/register
+  - 赠送 注册随机送 $1–$50 · 支持临时邮箱，签到续额度 · 签到 注册随机送 $1–$50 · 支持临时邮箱，签到续额度 · openai / anthropic
+- 🟢 **DoCode** https://docode.cc/register?aff=7bWb
+  - 赠送 ~$360 · anthropic / openai
+- 🟢 **Future Hub** https://api.futureppo.top/register
+  - 赠送 ~$20 · 签到 每日签到 $20 · openai / anthropic
+- 🟢 **HLOOL API** https://api.hlool.top/register
+  - 赠送 LDC 3 积分 = $1 充值兑换 · Codex 0.5x / Claude CC 2x 分组公益站 · openai / anthropic
+- 🟢 **Huainova** https://ai.huaibao.top/register
+  - 签到 注册送起步额度 · 签到 + 游戏玩法 + 深夜定点抽奖的公益站 · openai / anthropic
+- 🟢 **Impact Relay** https://impact-relay.com/sign-up
+  - 签到 多模型 API 网关 · 注册不送额度、无签到，目录内有 7 个定价为 0 的 -free 语言模型 · openai / anthropic
+- 🟢 **KiosAPI** https://kiosapi.com/sign-up
+  - openai / anthropic
+- 🟢 **Liminality** https://beizhi.dedyn.io/register
+  - 赠送 ~100 积分 · 签到 每日签到 100 积分 · openai / anthropic
+- 🟢 **LiveLove AI** https://livelove.dev/register
+  - 赠送 $1 · openai / anthropic
+- 🟢 **Long的AI** https://aaawinn.xyz/sign-up?aff=cspn
+  - 赠送 $5 · openai / anthropic
+- 🟢 **Lunora API** https://www.uselunora.com/register
+  - 赠送 订阅制中转 · 进 QQ 群领约 $10 GPT Pro 订阅，每日签到领小额 · 签到 订阅制中转 · 进 QQ 群领约 $10 GPT Pro 订阅，每日签到领小额 · openai / anthropic
+- 🟢 **Moyuu AI 公益站** https://moyuu.cc/register
+  - 赠送 Moyuu 公益站 · 赠送以控制台实际为准，面板每日更新 · openai / anthropic
+- 🟢 **Redapi** https://redapi.vip/register
+  - 赠送 $5 · anthropic / openai
+- 🟢 **S3AI API** https://ai.furry.vg/register
+  - openai / anthropic
+- 🟢 **ShareLLM** https://sharellm.net/register
+  - 赠送 ~$120 · openai / anthropic
+- 🟢 **Tokeness** https://tokeness.ai/sign-up
+  - 赠送 ~$0.50 · 签到 每日签到 $0.50 · openai / anthropic
+- 🟢 **Ultra Router** https://ultrarouter.org/register
+  - 赠送 ~$28 · 签到 每日签到 $28 · openai / anthropic
+- 🟢 **V-API 公益站** https://v-api.de5.net/register
+  - 赠送 每日随机签到额度 + LDC 积分兑换的公益站 · 签到 每日随机签到额度 + LDC 积分兑换的公益站 · openai / anthropic
+- 🟢 **免费 ChatGPT API** https://free.v36.cm/register
+  - openai / anthropic
+- 🟢 **初叶 Furry API** https://ai.chuyel.top/sign-up
+  - 赠送 ~10 积分 · 签到 每日签到 10 积分 · openai / anthropic
+- 🟢 **北洛API** https://beiluoxi.xyz/
+  - 签到 提供多模型 API 接入，注册用户可每日签到领取站内额度 · openai / anthropic
+- 🟢 **启源星** https://chuan.sylu.cc/register
+  - 赠送 $100 · 签到 邀请奖励 $50 + 每日签到 $50 · openai / anthropic
+- 🟢 **幻城网安** https://api.hcnsec.cn/sign-up?aff=zDqY
+  - 签到 新疆幻城网安科技公益大模型安全网关 · 注册开放，每日签到，余额可兑 SVIP · anthropic / openai
+- 🟢 **星见雅 API** https://new.xinjianya.top/sign-up
+  - 赠送 ~$20 · 签到 银狮计价公益站 · 注册送 200 银狮（约 $20），签到随机爆送 · openai / anthropic
+- 🟢 **橘子API** https://api.juziai.cc/register
+  - 赠送 $50 · 签到 注册送 $50 + 每日签到的公益聚合站 · openai / anthropic
+- 🟢 **熊猫API** https://api520.pro/register
+  - 赠送 ~$200 · openai / anthropic
+- 🟢 **维云** https://vsllm.com/register?aff=Aci9
+  - 签到 维云模型开放平台 · GitHub/OIDC 登录，67+ 模型，签到暂未开放 · anthropic / openai
+- 🟢 **聚合 API（aiyiwei）** https://aiyiwei.vip/register
+  - 赠送 签到日送约 $0.3 · 综合倍率 0.2–0.8 的聚合中转 · 签到 签到日送约 $0.3 · 综合倍率 0.2–0.8 的聚合中转 · openai / anthropic
+- 🟢 **薄荷公益站** https://x666.me/
+  - 赠送 $50 · 签到 LinuxDo 授权注册送 25 点 · 转盘签到续额度，附 Gemini Antigravity 渠道 · openai / anthropic
+- 🟢 **词元枢阁 Token Nexus** https://api.aisz.mom/register
+  - openai / anthropic
+- 🟢 **露娜** https://freeapi.site/register
+  - 签到 签到日随机 1–999 额度的聚合网关 · 邮箱白名单制 · openai / anthropic
+- 🟢 **黑与白公益站** https://ai.hybgzs.com/
+  - openai / anthropic
+
+## Gemini
+
+- 🟢 **Google AI Studio** https://itsfree.ai/provider/google-ai-studio/
+  - 赠送 $5/月 · `https://generativelanguage.googleapis.com/v1beta/openai`
+
+## GPT/OpenAI 兼容
+
+- 🟢 **88888 AI** https://88888.qzz.io/
+  - 赠送 $100 · openai
+- 🟢 **cheap** https://api.cheapcodex.online/register
+  - 赠送 $20 · 签到 注册送 $20 + 签到再领 $20 的轻量公益线路 · openai
+- 🟢 **GGBOOM 公益站** https://ai.qaq.al/
+  - 签到 Codex 系免费网关 · sign.qaq.al 过 PoW 签到领分发余额
+- 🟢 **Grox** https://www.mcgrox.top/register
+  - 赠送 ~$100 · openai
+- 🟢 **Key智API** https://aitokey.top
+- 🟢 **Kilo AI Gateway** https://kilo.ai/docs/gateway/models-and-providers
+- 🟢 **LinkAGI** https://api.linktoagi.com/sign-up?utm_source=ai-welfare-hub&utm_medium=directory&utm_campaign=trial_20261029
+  - openai
+- 🟢 **Matrix** https://matrix.mzsjai.com/login
+  - 赠送 600 积分
+- 🟢 **NOFX** https://nofx.one/zh-CN/sign-in?ref=1B51CYR5
+  - 赠送 30 积分 · 签到 注册赠送 20 积分 + 邀请奖励 5 积分 + 每日签到 5 积分
+- 🟢 **NovAI** https://aiapi-pro.com/register
+  - 赠送 $2 · 签到 注册赠送 $2 + 邀请奖励 $0 + 每日签到 $0 · openai
+- 🟢 **OpenCSG** https://opencsg.com
+  - openai
+- 🟢 **SeekAI** https://seekai.cc/sign-up?aff=jVlv
+- 🟢 **TrueSOTA** https://true-sota.com/register?aff=8DTJUTUBJNE3
+  - 赠送 $20 · 签到 注册赠送 $0 + 邀请奖励 $20 + 每日签到 $0 · openai
+- 🟢 **Vyce AI** https://vyceai.com/signup?ref=VYCE_HZ3N7M
+  - 赠送 ~$10 · openai
+- 🟢 **YisamaAPI** https://api.yisama.asia/register
+  - 赠送 $1 · 签到 注册送 $1 站内额度，支持每日签到的按量计费中转 · openai
+- 🟢 **君の公益** https://muyuan.do/
+  - 签到 LinuxDo 个人公益网关 · 只认 Codex CLI / Claude Code CLI，签到看资源 · openai
+- 🟢 **小欢公益站** https://free-llm.cups.moe
+- 🟢 **星河AI-key** https://key.x-dun.com/register
+  - openai
+- 🟢 **白嫖福利站** https://ai.baipiao.co/
+  - 赠送 白嫖 BaiPiao 官方福利站 · 每日签到随机 $1–$100，账号密码即注 · 签到 白嫖 BaiPiao 官方福利站 · 每日签到随机 $1–$100，账号密码即注
+- 🟢 **肖恩Ai** https://free.supxh.xin/register?code=FKGTEA
+  - 赠送 ~7000 积分 · 签到 注册赠送 5000 积分 + 每日签到 2000 积分
